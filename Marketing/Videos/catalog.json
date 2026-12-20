@@ -1,0 +1,1501 @@
+{
+ "updated": "2026-12-19",
+ "videos": [
+  {
+   "file": "hub/hub-full-flow-demo.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "Full Hub walkthrough in demo mode: signed out (Projects, Templates, Editors, Add-ons, Learn, News, Settings), then signed in (Dashboard, Publish, crash and bug windows, Analytics).",
+   "source": "Hub --demo-showcase=full, demo data",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 173.2,
+   "used_in": [
+    "blazium-hub README",
+    "blazium.app /download/hub"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-full-flow-demo.mp4"
+  },
+  {
+   "file": "hub/hub-clip-projects.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "Projects page: folder path with the eye toggle and the version picker.",
+   "source": "Cut from the Hub demo tour",
+   "recorded": "2026-12-19",
+   "width": 960,
+   "height": 540,
+   "seconds": 16.0,
+   "used_in": [
+    "blazium.app /download/hub"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-clip-projects.mp4"
+  },
+  {
+   "file": "hub/hub-clip-templates.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "Templates page: browsing and opening a template.",
+   "source": "Cut from the Hub demo tour",
+   "recorded": "2026-12-19",
+   "width": 960,
+   "height": 540,
+   "seconds": 16.0,
+   "used_in": [
+    "blazium.app /download/hub"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-clip-templates.mp4"
+  },
+  {
+   "file": "hub/hub-clip-news.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "News page: Engine filter and an opened article.",
+   "source": "Cut from the Hub demo tour",
+   "recorded": "2026-12-19",
+   "width": 960,
+   "height": 540,
+   "seconds": 18.0,
+   "used_in": [
+    "blazium.app /download/hub"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-clip-news.mp4"
+  },
+  {
+   "file": "hub/hub-clip-dashboard.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "Signing in and the Blazium Games dashboard.",
+   "source": "Cut from the Hub demo tour",
+   "recorded": "2026-12-19",
+   "width": 960,
+   "height": 540,
+   "seconds": 23.0,
+   "used_in": [
+    "blazium.app /download/hub",
+    "blazium.app /platform"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-clip-dashboard.mp4"
+  },
+  {
+   "file": "hub/hub-clip-bug-window.mp4",
+   "product": "Blazium Hub",
+   "kind": "tour",
+   "shows": "A bug ticket opened in its own window: report, filtered log, screenshot, Mark fixed.",
+   "source": "Cut from the Hub demo tour",
+   "recorded": "2026-12-19",
+   "width": 960,
+   "height": 540,
+   "seconds": 24.0,
+   "used_in": [
+    "blazium.app /download/hub"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/hub/hub-clip-bug-window.mp4"
+  },
+  {
+   "file": "tools/cli-tour.mp4",
+   "product": "blazium-cli",
+   "kind": "tour",
+   "shows": "Real terminal session: installing an editor, listing projects and remote-controlling a running editor.",
+   "source": "Real commands",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 35.7,
+   "used_in": [
+    "blazium-cli README",
+    "blazium.app /download/cli"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/cli-tour.mp4"
+  },
+  {
+   "file": "tools/toolchain-tour.mp4",
+   "product": "Blazium Toolchain",
+   "kind": "tour",
+   "shows": "Real terminal session: installing and checking console toolchains.",
+   "source": "Real commands",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 31.7,
+   "used_in": [
+    "blazium-toolchain README",
+    "blazium.app /download/toolchain"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/toolchain-tour.mp4"
+  },
+  {
+   "file": "tools/toolchain-n64-quad.mp4",
+   "product": "Blazium Toolchain",
+   "kind": "tour",
+   "shows": "A Nintendo 64 build running in the Ares emulator.",
+   "source": "Real build, emulator capture",
+   "recorded": "2026-12-19",
+   "width": 480,
+   "height": 360,
+   "seconds": 3.0,
+   "used_in": [
+    "blazium-toolchain README",
+    "blazium.app /download/toolchain"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/toolchain-n64-quad.mp4"
+  },
+  {
+   "file": "tools/crash-reporter-tour.mp4",
+   "product": "Blazium Crash Reporter",
+   "kind": "tour",
+   "shows": "The crash reporter window: reading a report, adding a note and sending it.",
+   "source": "Real app",
+   "recorded": "2026-12-19",
+   "width": 900,
+   "height": 640,
+   "seconds": 11.2,
+   "used_in": [
+    "blazium_crash_reporter README",
+    "blazium.app /download/crash-reporter"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/crash-reporter-tour.mp4"
+  },
+  {
+   "file": "tools/games-launcher-tour.mp4",
+   "product": "Blazium Games Launcher",
+   "kind": "tour",
+   "shows": "Launcher tour with sample data: library, game page, checkout, wallet, friends and chat.",
+   "source": "Launcher sample data",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 800,
+   "seconds": 41.2,
+   "used_in": [
+    "games_launcher README",
+    "blazium.app /platform"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/games-launcher-tour.mp4"
+  },
+  {
+   "file": "tools/skills-tour.mp4",
+   "product": "Blazium Skills",
+   "kind": "tour",
+   "shows": "Real terminal session in the skills repo: building and validating packs, checking examples, trigger evals.",
+   "source": "Real commands",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 23.2,
+   "used_in": [
+    "blazium-skills README",
+    "blazium.app /ai-agents"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/skills-tour.mp4"
+  },
+  {
+   "file": "tools/subagents-tour.mp4",
+   "product": "Blazium Subagents",
+   "kind": "tour",
+   "shows": "Real terminal session: installing the agents and skills from npm and reading the orchestrator.",
+   "source": "Real commands",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 25.5,
+   "used_in": [
+    "blazium-subagents README",
+    "blazium.app /ai-agents"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/tools/subagents-tour.mp4"
+  },
+  {
+   "file": "modules/module-ai-context-walkthrough.mp4",
+   "product": "Engine module: AI Context",
+   "module": "ai_context",
+   "group": "AI in games",
+   "kind": "module-walkthrough",
+   "shows": "Builds token-budgeted prompts for an in-game AI from the system prompt, live game state, memories and chat history. Title card, the ai_context_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/ai_context_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "29 tests, 251 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.2,
+   "stills": [
+    "modules/module-ai-context-card.png",
+    "modules/module-ai-context-results.png"
+   ],
+   "used_in": [
+    "articles ai-context-module",
+    "ai_context_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-ai-context-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-ai-controller-walkthrough.mp4",
+   "product": "Engine module: AI Controller",
+   "module": "ai_controller",
+   "group": "AI in games",
+   "kind": "module-walkthrough",
+   "shows": "Lets an AI play or steer your game through declared actions, speaking the Neuro Game API over WebSocket or in-process bridges. Title card, the ai_controller_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/ai_controller_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "14 tests, 168 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.4,
+   "stills": [
+    "modules/module-ai-controller-card.png",
+    "modules/module-ai-controller-results.png"
+   ],
+   "used_in": [
+    "articles ai-controller-module",
+    "ai_controller_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-ai-controller-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-analytics-walkthrough.mp4",
+   "product": "Engine module: Analytics",
+   "module": "analytics",
+   "group": "Quality, safety and telemetry",
+   "kind": "module-walkthrough",
+   "shows": "Opt-in game analytics: queue events to a JSONL file, respect consent and anonymous mode, and flush to your endpoint. Title card, the analytics_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/analytics_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "smoke test, no errors",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 22.6,
+   "stills": [
+    "modules/module-analytics-card.png",
+    "modules/module-analytics-results.png"
+   ],
+   "used_in": [
+    "analytics_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-analytics-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-anticheat-walkthrough.mp4",
+   "product": "Engine module: Anticheat",
+   "module": "anticheat",
+   "group": "Quality, safety and telemetry",
+   "kind": "module-walkthrough",
+   "shows": "Loads first-party anticheat runtimes that sit next to the executable, checks their ed25519 signatures and forwards ticks. Title card, the anticheat_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/anticheat_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "8 tests, 64 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-anticheat-card.png",
+    "modules/module-anticheat-results.png"
+   ],
+   "used_in": [
+    "articles anticheat-module",
+    "anticheat_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-anticheat-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-assettags-walkthrough.mp4",
+   "product": "Engine module: Asset Tags",
+   "module": "assettags",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "Tag scenes, textures and other files in the editor, then query those tags from tools and at runtime. Title card, the assettags_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/assettags_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "13 tests, 103 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.8,
+   "stills": [
+    "modules/module-assettags-card.png",
+    "modules/module-assettags-results.png"
+   ],
+   "used_in": [
+    "assettags_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-assettags-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-autowork-walkthrough.mp4",
+   "product": "Engine module: Autowork",
+   "module": "autowork",
+   "group": "Quality, safety and telemetry",
+   "kind": "module-walkthrough",
+   "shows": "The engine's built-in test framework: unit, integration and scene tests with doubles, spies, signal watchers and input simulation. Title card, the autowork_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/autowork_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "49 tests, 118 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.7,
+   "stills": [
+    "modules/module-autowork-card.png",
+    "modules/module-autowork-results.png"
+   ],
+   "used_in": [
+    "articles autowork-testing-framework-module",
+    "autowork_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-autowork-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-blazium-games-walkthrough.mp4",
+   "product": "Engine module: Blazium Games SDK",
+   "module": "blazium_games",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "The Blazium Games platform SDK: loads the redistributable and pumps its callbacks once per frame. Title card, the blazium_games_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/blazium_games_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "28 tests, 258 checks passing, 1 failing",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.3,
+   "stills": [
+    "modules/module-blazium-games-card.png",
+    "modules/module-blazium-games-results.png"
+   ],
+   "used_in": [
+    "blazium_games_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-blazium-games-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-clickertools-walkthrough.mp4",
+   "product": "Engine module: BigNum",
+   "module": "clickertools",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Arbitrary-precision numbers for idle and clicker games, with suffix formatting for very large values. Title card, the clickertools_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/clickertools_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "17 tests, 44 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.0,
+   "stills": [
+    "modules/module-clickertools-card.png",
+    "modules/module-clickertools-results.png"
+   ],
+   "used_in": [
+    "articles bignum-integration",
+    "clickertools_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-clickertools-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-coldstorage-walkthrough.mp4",
+   "product": "Engine module: ColdStorage",
+   "module": "coldstorage",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "An editor version-control provider backed by the ColdStorage client SDK, with settings in the inspector. Title card, the coldstorage_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/coldstorage_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "6 tests, 75 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.3,
+   "stills": [
+    "modules/module-coldstorage-card.png",
+    "modules/module-coldstorage-results.png"
+   ],
+   "used_in": [
+    "articles coldstorage-module",
+    "coldstorage_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-coldstorage-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-crash-reporter-walkthrough.mp4",
+   "product": "Engine module: Crash Reporter",
+   "module": "crash_reporter",
+   "group": "Quality, safety and telemetry",
+   "kind": "module-walkthrough",
+   "shows": "Writes a minidump and a JSON sidecar when the game crashes, so the Blazium Crash Reporter can send it with the player's consent. Title card, the crash_reporter_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/crash_reporter_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "smoke test, no errors",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 22.8,
+   "stills": [
+    "modules/module-crash-reporter-card.png",
+    "modules/module-crash-reporter-results.png"
+   ],
+   "used_in": [
+    "articles crash-reporter-module",
+    "crash_reporter_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-crash-reporter-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-crowdcontrol-walkthrough.mp4",
+   "product": "Engine module: Crowd Control",
+   "module": "crowdcontrol",
+   "group": "Streaming and live ops",
+   "kind": "module-walkthrough",
+   "shows": "Lets stream viewers trigger effects in your game through Crowd Control game packs. Title card, the crowdcontrol_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/crowdcontrol_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "18 tests, 19 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-crowdcontrol-card.png",
+    "modules/module-crowdcontrol-results.png"
+   ],
+   "used_in": [
+    "articles crowd-control-module",
+    "crowdcontrol_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-crowdcontrol-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-dddbrowser-walkthrough.mp4",
+   "product": "Engine module: DDDBrowser",
+   "module": "dddbrowser",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Authoring nodes and an exporter for DDDBrowser levels. Title card, the dddbrowser_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/dddbrowser_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "11 tests, 197 checks, 0 failing",
+   "status": "withdrawn",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-dddbrowser-card.png",
+    "modules/module-dddbrowser-results.png"
+   ],
+   "used_in": [],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-dddbrowser-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-device-autorun-walkthrough.mp4",
+   "product": "Engine module: Device Autorun",
+   "module": "device_autorun",
+   "group": "Export targets",
+   "kind": "module-walkthrough",
+   "shows": "Exports a Windows build with an autorun.inf, for games shipped on a disc or USB stick. Title card, the device_autorun_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/device_autorun_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "7 tests, 42 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 26.5,
+   "stills": [
+    "modules/module-device-autorun-card.png",
+    "modules/module-device-autorun-results.png"
+   ],
+   "used_in": [
+    "articles windows-export-targets",
+    "device_autorun_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-device-autorun-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-discord-walkthrough.mp4",
+   "product": "Engine module: Discord Social SDK",
+   "module": "discord",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "Discord's Social SDK in the engine: sign-in, rich presence, friends, invites and lobbies. Title card, the discord_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/discord_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "6 tests, 5 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 26.8,
+   "stills": [
+    "modules/module-discord-card.png",
+    "modules/module-discord-results.png"
+   ],
+   "used_in": [
+    "discord_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-discord-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-dotcsv-walkthrough.mp4",
+   "product": "Engine module: CSV",
+   "module": "dotcsv",
+   "group": "Data and files",
+   "kind": "module-walkthrough",
+   "shows": "Read, write, index and stream CSV and other delimited files, with dialects, typed rows and async tasks. Title card, the dotcsv_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/dotcsv_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "41 tests, 293 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-dotcsv-card.png",
+    "modules/module-dotcsv-results.png"
+   ],
+   "used_in": [
+    "articles dotcsv-module",
+    "dotcsv_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-dotcsv-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-dotenv-walkthrough.mp4",
+   "product": "Engine module: DotENV",
+   "module": "dotenv",
+   "group": "Data and files",
+   "kind": "module-walkthrough",
+   "shows": "Load .env files into your game or tools and read values with type conversion. Title card, the dotenv_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/dotenv_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "27 tests, 81 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.3,
+   "stills": [
+    "modules/module-dotenv-card.png",
+    "modules/module-dotenv-results.png"
+   ],
+   "used_in": [
+    "articles dotenv-module",
+    "dotenv_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-dotenv-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-dotini-walkthrough.mp4",
+   "product": "Engine module: INI files",
+   "module": "dotini",
+   "group": "Data and files",
+   "kind": "module-walkthrough",
+   "shows": "Read and write .ini configuration files, sections and keys included. Title card, the dotini_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/dotini_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "35 tests, 101 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.1,
+   "stills": [
+    "modules/module-dotini-card.png",
+    "modules/module-dotini-results.png"
+   ],
+   "used_in": [
+    "articles dotini-module",
+    "dotini_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-dotini-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-enetserver-walkthrough.mp4",
+   "product": "Engine module: ENet Server",
+   "module": "enetserver",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "A dedicated ENet server and client with peer management and packet helpers, outside the high-level multiplayer API. Title card, the enetserver_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/enetserver_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "18 tests, 58 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.1,
+   "stills": [
+    "modules/module-enetserver-card.png",
+    "modules/module-enetserver-results.png"
+   ],
+   "used_in": [
+    "articles new-enet-module",
+    "enetserver_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-enetserver-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-games-enet-webrtc-walkthrough.mp4",
+   "product": "Engine module: ENet over WebRTC",
+   "module": "games_enet_webrtc",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "Runs a Blazium lobby session that carries ENet traffic over WebRTC data channels, with a signalling client. Title card, the games_enet_webrtc_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/games_enet_webrtc_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "smoke test, 3 errors",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 22.5,
+   "stills": [
+    "modules/module-games-enet-webrtc-card.png",
+    "modules/module-games-enet-webrtc-results.png"
+   ],
+   "used_in": [
+    "games_enet_webrtc_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-games-enet-webrtc-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-gif-walkthrough.mp4",
+   "product": "Engine module: GIF",
+   "module": "gif",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Import animated GIFs as textures and record the game or editor viewport to GIF. Title card, the gif_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/gif_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "38 tests, 175 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.0,
+   "stills": [
+    "modules/module-gif-card.png",
+    "modules/module-gif-results.png"
+   ],
+   "used_in": [
+    "articles gif-module",
+    "gif_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-gif-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-goap-walkthrough.mp4",
+   "product": "Engine module: GOAP",
+   "module": "goap",
+   "group": "AI in games",
+   "kind": "module-walkthrough",
+   "shows": "Goal-oriented action planning: agents pick the cheapest sequence of actions that reaches a goal. Title card, the goap_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/goap_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "12 tests, 37 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.4,
+   "stills": [
+    "modules/module-goap-card.png",
+    "modules/module-goap-results.png"
+   ],
+   "used_in": [
+    "articles goap-module",
+    "goap_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-goap-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-httpserver-walkthrough.mp4",
+   "product": "Engine module: HTTP Server",
+   "module": "httpserver",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "An HTTP server inside the game or editor, with routing, JSON responses and server-sent events. Title card, the httpserver_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/httpserver_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "6 tests, 27 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.0,
+   "stills": [
+    "modules/module-httpserver-card.png",
+    "modules/module-httpserver-results.png"
+   ],
+   "used_in": [
+    "articles http-server-module",
+    "httpserver_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-httpserver-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-inter-dvd-walkthrough.mp4",
+   "product": "Engine module: Interactive DVD",
+   "module": "inter_dvd",
+   "group": "Export targets",
+   "kind": "module-walkthrough",
+   "shows": "Authors menus, chapters and buttons and exports a playable interactive DVD image. Title card, the inter_dvd_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/inter_dvd_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "24 tests, 203 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.0,
+   "stills": [
+    "modules/module-inter-dvd-card.png",
+    "modules/module-inter-dvd-results.png"
+   ],
+   "used_in": [
+    "articles interactive-dvd-export",
+    "inter_dvd_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-inter-dvd-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-irc-walkthrough.mp4",
+   "product": "Engine module: IRC Client",
+   "module": "irc",
+   "group": "Streaming and live ops",
+   "kind": "module-walkthrough",
+   "shows": "An IRC client with channels, users and DCC, plus a Twitch chat client built on it. Title card, the irc_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/irc_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "13 tests, 0 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-irc-card.png",
+    "modules/module-irc-results.png"
+   ],
+   "used_in": [
+    "irc_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-irc-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-json-walkthrough.mp4",
+   "product": "Engine module: JSON files",
+   "module": "json",
+   "group": "Data and files",
+   "kind": "module-walkthrough",
+   "shows": "Read, write, validate, format and query .json, .jsonc and .jsonl files, with editor syntax highlighting. Title card, the json_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/json_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "15 tests, 119 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-json-card.png",
+    "modules/module-json-results.png"
+   ],
+   "used_in": [
+    "articles json-module",
+    "json_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-json-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-justaacp-walkthrough.mp4",
+   "product": "Engine module: Agent Client Protocol",
+   "module": "justaacp",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "An Agent Client Protocol client and dock inside the editor, so a coding agent can work in the open project. Title card, the justaacp_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/justaacp_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "34 tests, 164 checks passing, 2 failing",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.5,
+   "stills": [
+    "modules/module-justaacp-card.png",
+    "modules/module-justaacp-results.png"
+   ],
+   "used_in": [
+    "justaacp_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-justaacp-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-justamcp-walkthrough.mp4",
+   "product": "Engine module: MCP server",
+   "module": "justamcp",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "An MCP server in the editor (port 6506) and in running games (6507), so AI agents can inspect and edit the project. Title card, the justamcp_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/justamcp_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "crashed during the run (access violation in test_catalog_sweep.gd)",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 32.9,
+   "stills": [
+    "modules/module-justamcp-card.png",
+    "modules/module-justamcp-results.png"
+   ],
+   "used_in": [
+    "justamcp_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-justamcp-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-jwttool-walkthrough.mp4",
+   "product": "Engine module: JWT",
+   "module": "jwttool",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "Create, sign, decode and verify JSON Web Tokens. Title card, the jwttool_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/jwttool_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "19 tests, 104 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-jwttool-card.png",
+    "modules/module-jwttool-results.png"
+   ],
+   "used_in": [
+    "articles jwttool-module",
+    "jwttool_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-jwttool-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-kickapi-walkthrough.mp4",
+   "product": "Engine module: Kick API",
+   "module": "kickapi",
+   "group": "Streaming and live ops",
+   "kind": "module-walkthrough",
+   "shows": "Kick's API for channels, chat, livestreams, moderation and OAuth. Title card, the kickapi_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/kickapi_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "5 tests, 2 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-kickapi-card.png",
+    "modules/module-kickapi-results.png"
+   ],
+   "used_in": [
+    "kickapi_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-kickapi-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-livewallpaper-walkthrough.mp4",
+   "product": "Engine module: Live Wallpaper",
+   "module": "livewallpaper",
+   "group": "Export targets",
+   "kind": "module-walkthrough",
+   "shows": "Exports a project as a Windows live wallpaper that runs behind the desktop icons. Title card, the livewallpaper_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/livewallpaper_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "12 tests, 42 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-livewallpaper-card.png",
+    "modules/module-livewallpaper-results.png"
+   ],
+   "used_in": [
+    "articles windows-export-targets",
+    "livewallpaper_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-livewallpaper-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-llama-cpp-walkthrough.mp4",
+   "product": "Engine module: llama.cpp",
+   "module": "llama_cpp",
+   "group": "AI in games",
+   "kind": "module-walkthrough",
+   "shows": "Runs local language models in GGUF format through llama.cpp, with sessions and embeddings. Title card, the llama_cpp_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/llama_cpp_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "27 tests, 285 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.0,
+   "stills": [
+    "modules/module-llama-cpp-card.png",
+    "modules/module-llama-cpp-results.png"
+   ],
+   "used_in": [
+    "articles local-ai-llama-cpp-and-sherpa-onnx",
+    "llama_cpp_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-llama-cpp-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-luau-walkthrough.mp4",
+   "product": "Engine module: Luau",
+   "module": "luau",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Luau as a scripting language next to GDScript, with an editor, formatter, debugger hooks and a language server. Title card, the luau_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/luau_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "46 tests, 131 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 29.6,
+   "stills": [
+    "modules/module-luau-card.png",
+    "modules/module-luau-results.png"
+   ],
+   "used_in": [
+    "luau_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-luau-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-multiuser-editor-walkthrough.mp4",
+   "product": "Engine module: Multi-user editor",
+   "module": "multiuser_editor",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "Several people edit the same project at once, with ghost cursors and per-user permissions. Title card, the multiuser_editor_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/multiuser_editor_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "19 tests, 359 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.1,
+   "stills": [
+    "modules/module-multiuser-editor-card.png",
+    "modules/module-multiuser-editor-results.png"
+   ],
+   "used_in": [
+    "articles multiuser-editor-module",
+    "multiuser_editor_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-multiuser-editor-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-navimesh-export-walkthrough.mp4",
+   "product": "Engine module: Navmesh Export",
+   "module": "navimesh_export",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Bakes 2D and 3D navigation meshes and exports them for game servers written outside the engine. Title card, the navimesh_export_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/navimesh_export_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "15 tests, 80 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.7,
+   "stills": [
+    "modules/module-navimesh-export-card.png",
+    "modules/module-navimesh-export-results.png"
+   ],
+   "used_in": [
+    "articles navmesh-export-module",
+    "navimesh_export_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-navimesh-export-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-obfuscation-walkthrough.mp4",
+   "product": "Engine module: Obfuscation",
+   "module": "obfuscation",
+   "group": "Quality, safety and telemetry",
+   "kind": "module-walkthrough",
+   "shows": "Marks builds with an identity and copyright claim and scans files for that evidence later. Title card, the obfuscation_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/obfuscation_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "22 tests, 272 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-obfuscation-card.png",
+    "modules/module-obfuscation-results.png"
+   ],
+   "used_in": [
+    "articles obfuscation-module",
+    "obfuscation_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-obfuscation-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-obsclient-walkthrough.mp4",
+   "product": "Engine module: OBS Client",
+   "module": "obsclient",
+   "group": "Streaming and live ops",
+   "kind": "module-walkthrough",
+   "shows": "Controls OBS Studio over obs-websocket: scenes, sources and recording. Title card, the obsclient_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/obsclient_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "9 tests, 0 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.6,
+   "stills": [
+    "modules/module-obsclient-card.png",
+    "modules/module-obsclient-results.png"
+   ],
+   "used_in": [
+    "obsclient_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-obsclient-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-openssl-tls-walkthrough.mp4",
+   "product": "Engine module: OpenSSL TLS",
+   "module": "openssl_tls",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "OpenSSL as the engine's TLS and DTLS backend. Title card, the openssl_tls_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/openssl_tls_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "18 tests, 212 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.7,
+   "stills": [
+    "modules/module-openssl-tls-card.png",
+    "modules/module-openssl-tls-results.png"
+   ],
+   "used_in": [
+    "articles openssl-tls-module",
+    "openssl_tls_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-openssl-tls-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-portals-walkthrough.mp4",
+   "product": "Engine module: Web portals",
+   "module": "portals",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "SDKs for web game portals: Poki, CrazyGames, GameDistribution, Newgrounds, YouTube, TikTok and more. Title card, the portals_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/portals_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "19 tests, 315 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.9,
+   "stills": [
+    "modules/module-portals-card.png",
+    "modules/module-portals-results.png"
+   ],
+   "used_in": [
+    "articles web-portals-module",
+    "portals_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-portals-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-rcon-walkthrough.mp4",
+   "product": "Engine module: RCON",
+   "module": "rcon",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "Source RCON server and client for remote admin commands on game servers. Title card, the rcon_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/rcon_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "8 tests, 21 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.0,
+   "stills": [
+    "modules/module-rcon-card.png",
+    "modules/module-rcon-results.png"
+   ],
+   "used_in": [
+    "articles rcon-module",
+    "rcon_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-rcon-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-remote-control-walkthrough.mp4",
+   "product": "Engine module: Remote Control",
+   "module": "remote_control",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "A localhost HTTP API that blazium-cli uses to check, command and script a running editor (port 6508). Title card, the remote_control_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/remote_control_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "8 tests, 54 checks passing, 1 failing",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.0,
+   "stills": [
+    "modules/module-remote-control-card.png",
+    "modules/module-remote-control-results.png"
+   ],
+   "used_in": [
+    "remote_control_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-remote-control-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-screensaver-walkthrough.mp4",
+   "product": "Engine module: Screensaver",
+   "module": "screensaver",
+   "group": "Export targets",
+   "kind": "module-walkthrough",
+   "shows": "Exports a project as a Windows screensaver (.scr). Title card, the screensaver_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/screensaver_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "15 tests, 81 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.3,
+   "stills": [
+    "modules/module-screensaver-card.png",
+    "modules/module-screensaver-results.png"
+   ],
+   "used_in": [
+    "articles windows-export-targets",
+    "screensaver_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-screensaver-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-semanticsearch-walkthrough.mp4",
+   "product": "Engine module: Semantic Search",
+   "module": "semanticsearch",
+   "group": "Editor and AI agents",
+   "kind": "module-walkthrough",
+   "shows": "Searches tagged project assets by meaning, with lexical and embedding backends. Title card, the semanticsearch_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/semanticsearch_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "12 tests, 128 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-semanticsearch-card.png",
+    "modules/module-semanticsearch-results.png"
+   ],
+   "used_in": [
+    "semanticsearch_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-semanticsearch-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-sherpa-onnx-walkthrough.mp4",
+   "product": "Engine module: Sherpa-ONNX speech",
+   "module": "sherpa_onnx",
+   "group": "AI in games",
+   "kind": "module-walkthrough",
+   "shows": "Offline speech recognition, text to speech and voice activity detection with sherpa-onnx models. Title card, the sherpa_onnx_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/sherpa_onnx_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "23 tests, 306 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.5,
+   "stills": [
+    "modules/module-sherpa-onnx-card.png",
+    "modules/module-sherpa-onnx-results.png"
+   ],
+   "used_in": [
+    "articles local-ai-llama-cpp-and-sherpa-onnx",
+    "sherpa_onnx_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-sherpa-onnx-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-socialexports-walkthrough.mp4",
+   "product": "Engine module: Social exports",
+   "module": "socialexports",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "Ship as a Discord Activity or a YouTube Playable, with each platform's SDK client. Title card, the socialexports_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/socialexports_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "27 tests, 367 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.0,
+   "stills": [
+    "modules/module-socialexports-card.png",
+    "modules/module-socialexports-results.png"
+   ],
+   "used_in": [
+    "articles blazium-youtube-playables-integration",
+    "socialexports_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-socialexports-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-socketio-walkthrough.mp4",
+   "product": "Engine module: Socket.IO Client",
+   "module": "socketio",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "A Socket.IO client with namespaces, events and acknowledgements. Title card, the socketio_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/socketio_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "7 tests, 34 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.0,
+   "stills": [
+    "modules/module-socketio-card.png",
+    "modules/module-socketio-results.png"
+   ],
+   "used_in": [
+    "articles socketio-client-module",
+    "socketio_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-socketio-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-sqlite3-walkthrough.mp4",
+   "product": "Engine module: SQLite",
+   "module": "sqlite3",
+   "group": "Data and files",
+   "kind": "module-walkthrough",
+   "shows": "SQLite databases with queries, blobs, backups and schema inspection. Title card, the sqlite3_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/sqlite3_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "56 tests, 179 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 30.0,
+   "stills": [
+    "modules/module-sqlite3-card.png",
+    "modules/module-sqlite3-results.png"
+   ],
+   "used_in": [
+    "articles sqlite3-module",
+    "sqlite3_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-sqlite3-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-steam-walkthrough.mp4",
+   "product": "Engine module: Steamworks",
+   "module": "steam",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "Steamworks in the engine: achievements, stats, inventory, Workshop and auth tickets. Title card, the steam_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/steam_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "3 tests, 1 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 26.6,
+   "stills": [
+    "modules/module-steam-card.png",
+    "modules/module-steam-results.png"
+   ],
+   "used_in": [
+    "steam_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-steam-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-tiled-importer-walkthrough.mp4",
+   "product": "Engine module: Tiled Importer",
+   "module": "tiled_importer",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Imports Tiled maps, tilesets, objects and project files as native scenes. Title card, the tiled_importer_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/tiled_importer_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "9 tests, 696 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.2,
+   "stills": [
+    "modules/module-tiled-importer-card.png",
+    "modules/module-tiled-importer-results.png"
+   ],
+   "used_in": [
+    "articles tiled-importer-module",
+    "tiled_importer_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-tiled-importer-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-town-sdk-walkthrough.mp4",
+   "product": "Engine module: Town SDK",
+   "module": "town_sdk",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "A client that connects the engine to a TownServer over ENet. Title card, the town_sdk_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/town_sdk_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "run did not reach the test summary",
+   "status": "withdrawn",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.0,
+   "stills": [
+    "modules/module-town-sdk-card.png",
+    "modules/module-town-sdk-results.png"
+   ],
+   "used_in": [],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-town-sdk-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-trenchbroom-walkthrough.mp4",
+   "product": "Engine module: TrenchBroom",
+   "module": "trenchbroom",
+   "group": "Content and gameplay",
+   "kind": "module-walkthrough",
+   "shows": "Quake-style level workflow: FGD entity definitions, .map, palette and WAD files, plus TrenchBroom and NetRadiant configs. Title card, the trenchbroom_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/trenchbroom_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "26 tests, 375 checks, 0 failing; the engine then crashes on exit, after the summary",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 28.1,
+   "stills": [
+    "modules/module-trenchbroom-card.png",
+    "modules/module-trenchbroom-results.png"
+   ],
+   "used_in": [
+    "articles trenchbroom-module",
+    "trenchbroom_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-trenchbroom-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-twitchapi-walkthrough.mp4",
+   "product": "Engine module: Twitch API",
+   "module": "twitchapi",
+   "group": "Streaming and live ops",
+   "kind": "module-walkthrough",
+   "shows": "Twitch's Helix API for channels, chat, clips, channel points, bits and moderation. Title card, the twitchapi_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/twitchapi_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "6 tests, 1 checks, 0 failing",
+   "status": "ready",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 26.8,
+   "stills": [
+    "modules/module-twitchapi-card.png",
+    "modules/module-twitchapi-results.png"
+   ],
+   "used_in": [
+    "twitchapi_module_tests README",
+    "blazium.app /features"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-twitchapi-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-warcry-walkthrough.mp4",
+   "product": "Engine module: Warcry voice",
+   "module": "warcry",
+   "group": "Networking and servers",
+   "kind": "module-walkthrough",
+   "shows": "Opus voice chat client that talks to a Warcry server over ENet. Title card, the warcry_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/warcry_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "14 tests, 119 checks passing, 3 failing",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 27.4,
+   "stills": [
+    "modules/module-warcry-card.png",
+    "modules/module-warcry-results.png"
+   ],
+   "used_in": [
+    "warcry_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-warcry-walkthrough.mp4"
+  },
+  {
+   "file": "modules/module-xbox-walkthrough.mp4",
+   "product": "Engine module: Microsoft GDK",
+   "module": "xbox",
+   "group": "Stores, platforms and identity",
+   "kind": "module-walkthrough",
+   "shows": "Microsoft GDK for PC and Xbox: Xbox services sign-in and achievements. Off by default. Title card, the xbox_module_tests file list and test code, the real test run, and a result card.",
+   "source": "Real Autowork run of github.com/blazium-games/xbox_module_tests on Blazium 0.9.83 (Godot 4.8 line), Windows 64-bit",
+   "result": "76 tests, 16 checks passing, 85 failing",
+   "status": "needs-fix",
+   "recorded": "2026-12-19",
+   "width": 1280,
+   "height": 720,
+   "seconds": 31.4,
+   "stills": [
+    "modules/module-xbox-card.png",
+    "modules/module-xbox-results.png"
+   ],
+   "used_in": [
+    "xbox_module_tests README"
+   ],
+   "url": "https://github.com/blazium-games/blazium-assets/raw/main/Marketing/Videos/modules/module-xbox-walkthrough.mp4"
+  }
+ ]
+}
