@@ -7,6 +7,7 @@ Every video made for Blazium marketing so far, with what it shows, how it was ma
 - `hub/hub-<what>.mp4`: Blazium Hub recordings and clips cut from them.
 - `tools/<product>-<what>.mp4`: CLI, toolchain, crash reporter, launcher, skills and subagents.
 - `modules/module-<module>-walkthrough.mp4`: one per engine module. Each has a matching `-card.png` (title card) and `-results.png` (last frame of the test run).
+- `modules/module-<module>-editor.mp4`: one per engine module, a tour of its test project in the editor (see below).
 
 Masters are H.264 MP4. Make GIFs from them when a page needs one; don't commit GIFs here.
 
@@ -71,6 +72,77 @@ Each walkthrough is a title card, the module's test project (file list and a rea
 | [Twitch API](modules/module-twitchapi-walkthrough.mp4) | Streaming and live ops | 6 tests, 1 checks, 0 failing | ready | 27 s | twitchapi_module_tests README, blazium.app /features |
 | [Warcry voice](modules/module-warcry-walkthrough.mp4) | Networking and servers | 14 tests, 119 checks passing, 3 failing | needs-fix | 27 s | warcry_module_tests README |
 | [Microsoft GDK](modules/module-xbox-walkthrough.mp4) | Stores, platforms and identity | 76 tests, 16 checks passing, 85 failing | needs-fix | 31 s | xbox_module_tests README |
+
+## Module editor tours
+
+A second video for each module, made in the editor instead of a terminal. After the module's title card, the 0.9.83 editor opens the module's test project and looks around it the way a person would:
+
+1. It browses the `tests` folder in the FileSystem dock.
+2. It reads up to two test scripts in the script editor.
+3. It opens the built-in help for the module's main classes.
+4. It adds the module's node to a new scene and selects it in the inspector.
+5. It opens the project's own scenes and plays the main scene in the Game tab, when the project has them.
+6. It presses Play on a small test-runner scene, which runs the project's Autowork tests in the game window and shows the totals.
+
+A small editor plugin drives each step at a reading pace. The recording is taken from the editor's own window, so nothing else on the desktop is in it. Each project is a throwaway copy, and nothing was changed in the test repos.
+
+Some test suites call editor-only APIs. In a game window those tests fail even though they pass from the command line, so those tours leave the test run out and say why in `Result`. `Status` works like the walkthroughs: `needs-fix` means the run shown on screen has failures.
+
+| Module | Group | Result | Status | Length |
+|---|---|---|---|---|
+| [AI Context](modules/module-ai-context-editor.mp4) | AI in games | 29 tests, 251 checks passing, 0 failing (run in the editor's game window) | ready | 52 s |
+| [AI Controller](modules/module-ai-controller-editor.mp4) | AI in games | 14 tests, 168 checks passing, 0 failing (run in the editor's game window) | ready | 54 s |
+| [Analytics](modules/module-analytics-editor.mp4) | Quality, safety and telemetry | Test run not shown: its tests are a command-line smoke script, not Autowork tests. Command-line result: smoke test, no errors | ready | 34 s |
+| [Anticheat](modules/module-anticheat-editor.mp4) | Quality, safety and telemetry | 8 tests, 64 checks passing, 0 failing (run in the editor's game window) | ready | 44 s |
+| [Asset Tags](modules/module-assettags-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 13 tests, 103 checks, 0 failing | ready | 40 s |
+| [Autowork](modules/module-autowork-editor.mp4) | Quality, safety and telemetry | 49 tests, 118 checks passing, 0 failing (run in the editor's game window) | ready | 55 s |
+| [Blazium Games SDK](modules/module-blazium-games-editor.mp4) | Stores, platforms and identity | 28 tests, 258 checks passing, 1 failing (run in the editor's game window) | needs-fix | 50 s |
+| [BigNum](modules/module-clickertools-editor.mp4) | Content and gameplay | 17 tests, 44 checks passing, 0 failing (run in the editor's game window) | ready | 38 s |
+| [ColdStorage](modules/module-coldstorage-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 6 tests, 75 checks, 0 failing | ready | 45 s |
+| [Crash Reporter](modules/module-crash-reporter-editor.mp4) | Quality, safety and telemetry | Test run not shown: its tests are a command-line smoke script, not Autowork tests. Command-line result: see the walkthrough | ready | 35 s |
+| [Crowd Control](modules/module-crowdcontrol-editor.mp4) | Streaming and live ops | 18 tests, 19 checks passing, 0 failing (run in the editor's game window) | ready | 40 s |
+| [DDDBrowser](modules/module-dddbrowser-editor.mp4) | Content and gameplay | 11 tests, 197 checks passing, 0 failing (run in the editor's game window) | ready | 54 s |
+| [Device Autorun](modules/module-device-autorun-editor.mp4) | Export targets | 7 tests, 42 checks passing, 0 failing (run in the editor's game window) | ready | 63 s |
+| [Discord Social SDK](modules/module-discord-editor.mp4) | Stores, platforms and identity | 6 tests, 5 checks passing, 0 failing (run in the editor's game window) | ready | 72 s |
+| [CSV](modules/module-dotcsv-editor.mp4) | Data and files | 41 tests, 293 checks passing, 0 failing (run in the editor's game window) | ready | 49 s |
+| [DotENV](modules/module-dotenv-editor.mp4) | Data and files | 27 tests, 81 checks passing, 0 failing (run in the editor's game window) | ready | 46 s |
+| [INI files](modules/module-dotini-editor.mp4) | Data and files | 35 tests, 101 checks passing, 0 failing (run in the editor's game window) | ready | 45 s |
+| [ENet Server](modules/module-enetserver-editor.mp4) | Networking and servers | 18 tests, 58 checks passing, 0 failing (run in the editor's game window) | ready | 56 s |
+| [ENet over WebRTC](modules/module-games-enet-webrtc-editor.mp4) | Networking and servers | Test run not shown: its tests are a command-line smoke script, not Autowork tests. Command-line result: see the walkthrough | ready | 31 s |
+| [GIF](modules/module-gif-editor.mp4) | Content and gameplay | 38 tests, 175 checks passing, 0 failing (run in the editor's game window) | ready | 69 s |
+| [GOAP](modules/module-goap-editor.mp4) | AI in games | 12 tests, 37 checks passing, 0 failing (run in the editor's game window) | ready | 63 s |
+| [HTTP Server](modules/module-httpserver-editor.mp4) | Networking and servers | 6 tests, 27 checks passing, 0 failing (run in the editor's game window) | ready | 46 s |
+| [Interactive DVD](modules/module-inter-dvd-editor.mp4) | Export targets | 24 tests, 203 checks passing, 0 failing (run in the editor's game window) | ready | 79 s |
+| [IRC Client](modules/module-irc-editor.mp4) | Streaming and live ops | 13 tests, 0 checks passing, 0 failing (run in the editor's game window) | ready | 48 s |
+| [JSON files](modules/module-json-editor.mp4) | Data and files | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 15 tests, 119 checks, 0 failing | ready | 34 s |
+| [Agent Client Protocol](modules/module-justaacp-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 34 tests, 164 checks passing, 2 failing | ready | 46 s |
+| [MCP server](modules/module-justamcp-editor.mp4) | Editor and AI agents | Test run not shown: the command-line test run crashes. Command-line result: crashed during the run (access violation in test_catalog_sweep.gd) | ready | 66 s |
+| [JWT](modules/module-jwttool-editor.mp4) | Stores, platforms and identity | 19 tests, 104 checks passing, 0 failing (run in the editor's game window) | ready | 57 s |
+| [Kick API](modules/module-kickapi-editor.mp4) | Streaming and live ops | 5 tests, 2 checks passing, 0 failing (run in the editor's game window) | ready | 49 s |
+| [Live Wallpaper](modules/module-livewallpaper-editor.mp4) | Export targets | 12 tests, 42 checks passing, 0 failing (run in the editor's game window) | ready | 64 s |
+| [llama.cpp](modules/module-llama-cpp-editor.mp4) | AI in games | 27 tests, 285 checks passing, 0 failing (run in the editor's game window) | ready | 51 s |
+| [Luau](modules/module-luau-editor.mp4) | Content and gameplay | 46 tests, 129 checks passing, 0 failing (run in the editor's game window) | ready | 58 s |
+| [Multi-user editor](modules/module-multiuser-editor-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: see the walkthrough | ready | 54 s |
+| [Navmesh Export](modules/module-navimesh-export-editor.mp4) | Content and gameplay | 15 tests, 80 checks passing, 0 failing (run in the editor's game window) | ready | 69 s |
+| [Obfuscation](modules/module-obfuscation-editor.mp4) | Quality, safety and telemetry | 22 tests, 272 checks passing, 0 failing (run in the editor's game window) | ready | 52 s |
+| [OBS Client](modules/module-obsclient-editor.mp4) | Streaming and live ops | 9 tests, 0 checks passing, 0 failing (run in the editor's game window) | ready | 43 s |
+| [OpenSSL TLS](modules/module-openssl-tls-editor.mp4) | Networking and servers | 18 tests, 212 checks passing, 0 failing (run in the editor's game window) | ready | 45 s |
+| [Web portals](modules/module-portals-editor.mp4) | Stores, platforms and identity | 19 tests, 315 checks passing, 0 failing (run in the editor's game window) | ready | 50 s |
+| [RCON](modules/module-rcon-editor.mp4) | Networking and servers | 8 tests, 21 checks passing, 0 failing (run in the editor's game window) | ready | 51 s |
+| [Remote Control](modules/module-remote-control-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: see the walkthrough | ready | 40 s |
+| [Screensaver](modules/module-screensaver-editor.mp4) | Export targets | 15 tests, 81 checks passing, 0 failing (run in the editor's game window) | ready | 79 s |
+| [Semantic Search](modules/module-semanticsearch-editor.mp4) | Editor and AI agents | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 12 tests, 128 checks, 0 failing | ready | 39 s |
+| [Sherpa-ONNX speech](modules/module-sherpa-onnx-editor.mp4) | AI in games | 23 tests, 306 checks passing, 0 failing (run in the editor's game window) | ready | 62 s |
+| [Social exports](modules/module-socialexports-editor.mp4) | Stores, platforms and identity | 27 tests, 367 checks passing, 0 failing (run in the editor's game window) | ready | 59 s |
+| [Socket.IO Client](modules/module-socketio-editor.mp4) | Networking and servers | 7 tests, 34 checks passing, 0 failing (run in the editor's game window) | ready | 53 s |
+| [SQLite](modules/module-sqlite3-editor.mp4) | Data and files | 56 tests, 179 checks passing, 0 failing (run in the editor's game window) | ready | 68 s |
+| [Steamworks](modules/module-steam-editor.mp4) | Stores, platforms and identity | 3 tests, 1 checks passing, 0 failing (run in the editor's game window) | ready | 70 s |
+| [Tiled Importer](modules/module-tiled-importer-editor.mp4) | Content and gameplay | 9 tests, 696 checks passing, 0 failing (run in the editor's game window) | ready | 62 s |
+| [Town SDK](modules/module-town-sdk-editor.mp4) | Networking and servers | Test run not shown: the test runner found no tests in a game window. Command-line result: see the walkthrough | ready | 34 s |
+| [TrenchBroom](modules/module-trenchbroom-editor.mp4) | Content and gameplay | Test run not shown: its tests need the editor itself, so a game-window run would show failures the command-line run doesn't. Command-line result: 26 tests, 375 checks, 0 failing; the engine then crashes on exit, after the summary | ready | 40 s |
+| [Twitch API](modules/module-twitchapi-editor.mp4) | Streaming and live ops | 6 tests, 1 checks passing, 0 failing (run in the editor's game window) | ready | 55 s |
+| [Warcry voice](modules/module-warcry-editor.mp4) | Networking and servers | 14 tests, 121 checks passing, 5 failing (run in the editor's game window) | needs-fix | 53 s |
+| [Microsoft GDK](modules/module-xbox-editor.mp4) | Stores, platforms and identity | 76 tests, 16 checks passing, 85 failing (run in the editor's game window) | needs-fix | 64 s |
 
 ## Product tours
 
